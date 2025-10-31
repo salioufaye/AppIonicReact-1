@@ -1,0 +1,7 @@
+{
+  "name": "PremierProjetIonic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
